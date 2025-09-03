@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phool.co - Sustainable Flower Products</title>
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.7;
+      background-color: #fdfdfd;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(to right, #f8d6e1, #fef7f1);
+      padding: 30px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      color: #8b2c56;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #444;
+      font-style: italic;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url("images/home-banner.jpg") center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+      position: relative;
+    }
+    .hero h2 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+    }
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 25px;
+    }
+    .hero button {
+      background: #8b2c56;
+      color: white;
+      padding: 14px 30px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .hero button:hover {
+      background: #5c1c3a;
+    }
+
+    /* Navigation */
+    nav {
+      background: #333;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav ul li a {
+      display: block;
+      padding: 14px 22px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav ul li a:hover {
+      background: #8b2c56;
+      border-radius: 5px;
+    }
+
+    /* Sections */
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #8b2c56;
+      text-align: center;
+      border-bottom: 3px solid #8b2c56;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    section p {
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+    }
+    section img {
+      max-width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease-in-out;
+    }
+    section img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Grid Layout */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      align-items: center;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #8b2c56;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #5c1c3a;
+    }
+
+    /* Contact Form */
+    form {
+      display: grid;
+      gap: 15px;
+      max-width: 600px;
+      margin: auto;
+      background: #f8f8f8;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    }
+    form input, form textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    form button {
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      background: #8b2c56;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    form button:hover {
+      background: #5c1c3a;
+    }
+   
+    .hero {
+  height: 100vh; /* full screen */
+  background: url("D:/SP/internship/final project/images/home-banner.webp") no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+/* Dark overlay for readability */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5); /* dark overlay */
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero h2 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.hero p {
+  font-size: 1.3rem;
+  margin-bottom: 25px;
+  line-height: 1.8;
+  font-weight: 500;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+
+.hero button {
+  background: #8b2c56;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.hero button:hover {
+  background: #5c1c3a;
+}
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+      margin-top: 40px;
+    }
+    footer ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 15px;
+    }
+    footer ul li {
+      margin: 5px 15px;
+    }
+    footer ul li a {
+      color: #ddd;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    footer ul li a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    /* Media Queries */
+   /* Media Queries */
+@media (max-width: 768px) {
+  header h1 { font-size: 32px; }
+  .hero h2 { font-size: 32px; }
+  .hero p { font-size: 16px; }
+  nav ul { flex-direction: column; }
+  section h2 { font-size: 32px; }
+}
+
+@media (max-width: 480px) {
+  .hero { padding: 80px 15px; }
+  .hero h2 { font-size: 24px; }
+  .btn { font-size: 14px; padding: 10px 18px; }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🌸 Phool.co</h1>
+    <p><u>Transforming Temple Flowers</u> into <b>eco-friendly</b> lifestyle products</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#sustainability">Sustainability</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#corporate">Corporate Orders</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+<!-- Hero -->
+<div class="hero" id="home">
+  <div class="hero-content">
+    <h2>🌍 Sustainable Living, One Flower at a Time</h2>
+    <p>
+      Join us in creating a <u>greener tomorrow</u> with 
+      <b>eco-conscious</b> products crafted from recycled flowers.
+    </p>
+    <button onclick="location.href='#shop'">Shop Now</button>
+  </div>
+</div>
+
+
+  <!-- Shop -->
+  <section id="shop">
+    <h2>Our Shop</h2>
+    <div class="grid">
+      <div>
+        <p><b>Handcrafted with care:</b> Our range includes incense sticks, candles, essential oils, and organic compost. 
+        Every product is <u>100% natural</u> and contributes to reducing river pollution.</p>
+        <a href="#contact" class="btn">Order Now</a>
+      </div>
+      <div>
+        <img src="D:\SP\internship\final project\images\shop-products.webp"alt="Artisan incense and candles display">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Phool.co is <b>India’s first</b> company to recycle temple flowers into sustainable lifestyle products. 
+     Every day, <u>8 million tonnes</u> of flowers are dumped into rivers, causing water pollution. 
+     We collect these flowers and transform them into natural incense sticks, cones, organic compost, and bio-leathers.</p>
+
+    <p><b>Our Mission:</b> <u>Turn waste into value, protect rivers, and create livelihoods.</u> 
+     We employ women from marginalized communities, giving them stable incomes and dignity of work.</p>
+
+    <p>By choosing Phool.co, you don’t just buy a product – you support a <b>cleaner river, a greener planet, 
+     and a brighter future</b> for communities.</p>
+  </section>
+
+  <!-- Sustainability -->
+  <section id="sustainability">
+    <h2>Sustainability</h2>
+    <div class="grid">
+      <div>
+        <p>We believe in a <b>circular economy</b>. Flowers collected from temples are carefully segregated, 
+        dried, and transformed into <u>eco-friendly lifestyle items</u>. This prevents pollution and creates meaningful employment.</p>
+        <a href="#blog" class="btn">Read Our Impact</a>
+      </div>
+      <div>
+        <img src="D:\SP\internship\final project\images\sustainable-life.webp" alt="Organic home setting with candles">
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog">
+    <h2>Eco Blog</h2>
+    <p>Read stories about <b>sustainability</b>, eco-living, and mindful rituals.  
+       Learn how simple changes in your daily life can contribute to a <u>greener earth</u>.</p>
+    <a href="#contact" class="btn">Subscribe</a>
+  </section>
+
+  <!-- Corporate Orders -->
+  <section id="corporate">
+    <h2>Corporate Orders</h2>
+    <p>We specialize in <u>eco-conscious gift sets</u> perfect for corporate events, festivals, and personal celebrations.  
+       Our customized packages include incense kits, candles, and plant-based leather accessories.</p>
+    <img src="D:\SP\internship\final project\images\corporate-gifts.jpg" alt="Flower growing candle gifts">
+    <br><br>
+    <a href="#contact" class="btn">Get a Quote</a>
+  </section>
+
+  <!-- Contact + Feedback Form -->
+  <section id="contact">
+    <h2>Contact & Feedback</h2>
+    <p><b>Email:</b> support@phool.co | <b>Phone:</b> +91 12345 67890</p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message or Feedback" required></textarea>
+      <button type="submit">Send Feedback</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <ul>
+      <li><a href="#">FAQ</a></li>
+      <li><a href="#">Shipping & Returns</a></li>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Terms</a></li>
+      <li><a href="#">Careers</a></li>
+      <li><a href="#">Social Links</a></li>
+    </ul>
+    <p>&copy; 2025 Phool.co | <u>Sustainability for a Better Tomorrow</u></p>
+  </footer>
+
+</body>
+</html>
